@@ -1,1 +1,1 @@
-hi
+The goal is to have very similar syntax as python but with some added key words to get it to go bare to the C++ code or maybe even C. We plan of it being a compiled language but have a interpreted file type to import from an Sd card and have a differing syntax to leverage it being interpreted. we will also make a config file to edit the gc deeply and add "deep functions" that run faster and are called a little different. A default integration with AIM and CLEAR for extra functionality. It will use the PROS for v5 API for the deepest I feel comfortable with.
