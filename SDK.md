@@ -1,0 +1,1 @@
+As of now we need to make a SDK for the code to make it possible to use python like syntax in C++ however we will want to switch to a language form to get a python first syntax and better integration with the GC and allow use to do cool things like using double quotation marks to get raw C++ and to get much more organized code that makes more sense to code in.
