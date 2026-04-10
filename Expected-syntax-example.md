@@ -23,3 +23,15 @@ if (true){
   std::cout << a << std::endl;
 }
 ""
+
+i"" #interpted portion same syntax as normal
+
+print("Hello World!")
+
+for i in range(10):
+  print(i)
+
+if true:
+  a="we wo we wo"
+  print(a)
+""
